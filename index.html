@@ -3,204 +3,139 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PhysioHub | Physiotherapy Learning Hub</title>
-<meta name="description" content="PhysioHub - a complete physiotherapy learning platform for BPT and MPT students, entrance preparation, question papers, notes, quizzes and research.">
+<meta name="description" content="PhysioHub Learning - physiotherapy knowledge, BPT and MPT learning, clinical skills and research.">
+<title>PhysioHub Learning | Physiotherapy Knowledge Hub</title>
 <style>
-:root{--navy:#08324d;--teal:#0b8f8c;--cyan:#dff7f5;--bg:#f5f8fa;--card:#fff;--text:#17212b;--muted:#667784;--line:#dbe5ea;--gold:#f3b64b;--shadow:0 12px 32px rgba(8,50,77,.09)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1180px,92%);margin:auto}
-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:26px;font-weight:900;color:var(--navy)}.brand span{color:var(--teal)}.links{display:flex;gap:20px;align-items:center}.links a{font-size:14px;font-weight:700;color:var(--navy)}.links a:hover{color:var(--teal)}.menu{display:none;font-size:28px}
-.hero{background:linear-gradient(135deg,var(--navy),#0b6670);color:#fff;padding:82px 0}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}.badge{display:inline-block;background:rgba(255,255,255,.14);padding:7px 13px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.08em}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:16px 0}.hero h1 span{color:#91ebe4}.hero p{font-size:18px;color:#e6f8f8;max-width:720px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 19px;border-radius:999px;font-weight:800;border:1px solid transparent}.primary{background:#fff;color:var(--navy)}.secondary{border-color:#fff;color:#fff}.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:26px;padding:35px;text-align:center}.hero-card .big{font-size:74px}
-section{padding:72px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 40px}.eyebrow{color:var(--teal);font-size:12px;font-weight:900;letter-spacing:.13em}.section-head h2{font-size:36px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow);transition:.2s}.card:hover{transform:translateY(-4px)}.icon{font-size:40px}.card h3{margin:10px 0 7px;color:var(--navy)}.card p{color:var(--muted);margin:0 0 16px}.link{color:var(--teal);font-weight:800}
-.searchbox{max-width:720px;margin:0 auto 30px}.searchbox input{width:100%;padding:16px 20px;border:2px solid var(--line);border-radius:999px;font-size:16px;outline:none}.searchbox input:focus{border-color:var(--teal)}
-.subjects{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.subject{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.subject strong{color:var(--navy)}.subject small{display:block;color:var(--muted);margin-top:5px}
-.year-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.year{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.year h3{margin:0 0 8px;color:var(--navy)}
-.papers{background:#fff}.paper-layout{display:grid;grid-template-columns:1fr 1fr;gap:22px}.paper-box{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:25px}.paper-box h3{color:var(--navy)}.paper-box ul{padding-left:20px}.paper-box li{margin:8px 0}.paper-box a{color:var(--teal);font-weight:800}
-.feature{background:var(--navy);color:#fff}.feature h2{font-size:35px}.feature p{color:#d7e7ed}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.checks{list-style:none;padding:0}.checks li{margin:10px 0}
-.quiz{background:linear-gradient(135deg,#e7faf8,#f8fcfd)}.quiz-box{max-width:800px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}.option{display:block;width:100%;text-align:left;margin:9px 0;padding:12px 15px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer}.option:hover{border-color:var(--teal)}#quizResult{font-weight:800;margin-top:15px}
-.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:35px;align-items:center}.profile{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;text-align:center;box-shadow:var(--shadow)}.profile .person{font-size:70px}.about h2{color:var(--navy);font-size:34px}
-footer{background:#061e30;color:#fff;padding:42px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}.footer-grid p,.footer-grid a{color:#b8cbd4}.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:28px;padding-top:18px;text-align:center;color:#9eb2bc}
-@media(max-width:850px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero-grid,.feature-grid,.about,.paper-layout{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.subjects{grid-template-columns:1fr 1fr}.year-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr}}
-@media(max-width:520px){.grid,.subjects,.year-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero h1{font-size:46px}}
+:root{--navy:#10243a;--blue:#176b87;--teal:#18a6a6;--bg:#f4f8fb;--card:#fff;--ink:#203244;--muted:#657789;--line:#dce6ed;--soft:#eaf5f7;--shadow:0 8px 28px #17334a12}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}.top{background:var(--navy);color:#fff;padding:8px 5%;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.nav{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #10243a12;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:22px;font-weight:800;color:var(--navy)}.brand span{color:var(--teal)}.links{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:13px;font-weight:700}.links a:hover{color:var(--teal)}.btn{border:0;border-radius:9px;padding:10px 16px;background:var(--teal);color:#fff;font-weight:700}.btn.secondary{background:var(--navy)}.btn.light{background:var(--soft);color:var(--blue)}.wrap{max-width:1180px;margin:auto;padding:0 22px}.hero{background:linear-gradient(125deg,#10243a,#176b87 70%,#18a6a6);color:white;padding:64px 0 55px}.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:35px;align-items:center}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:0 0 15px}.hero p{font-size:17px;max-width:650px;color:#e4f5f7}.search{display:flex;gap:8px;max-width:650px;margin-top:24px}.search input{flex:1;min-width:0;border:0;border-radius:9px;padding:14px}.hero-panel{background:#ffffff18;border:1px solid #ffffff44;border-radius:18px;padding:22px}.hero-panel strong{font-size:30px;display:block}.hero-panel .statgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.section{padding:48px 0}.section.alt{background:#eaf2f6}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}.eyebrow{color:var(--teal);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px}.section h2{font-size:29px;line-height:1.2;margin:4px 0 8px;color:var(--navy)}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.grid.four{grid-template-columns:repeat(4,1fr)}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:19px;box-shadow:var(--shadow)}.card h3{margin:6px 0;color:var(--navy);font-size:18px}.card p{margin:5px 0 12px;color:var(--muted);font-size:14px}.emoji{font-size:25px}.tag{display:inline-block;background:var(--soft);color:var(--blue);padding:3px 9px;border-radius:20px;font-size:11px;font-weight:700;margin:2px}.card button{margin-top:8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.list{padding-left:20px}.list li{margin:7px 0}.toolrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.field{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#203244;margin:5px 0 12px}.small{font-size:12px;color:var(--muted)}.item{padding:13px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item strong{color:var(--navy)}.quiz-option{display:block;text-align:left;width:100%;margin:7px 0;padding:11px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}.quiz-option:hover{border-color:var(--teal)}.notice{background:#fff8e8;border-left:4px solid #d99b2b;padding:13px;border-radius:8px;font-size:13px;color:#6b552a}.footer{background:var(--navy);color:#d9e6ee;padding:35px 0}.footer a{color:#fff;text-decoration:underline}.hide{display:none!important}.dark{--bg:#101b27;--card:#192a39;--ink:#e6eef4;--muted:#a9bac8;--line:#304657;--soft:#203c49;--navy:#0b1722}.dark .nav,.dark .field,.dark .quiz-option{background:#192a39;color:#e6eef4}.dark .section.alt{background:#142331}.dark .card h3,.dark .section h2,.dark .item strong{color:#e6eef4}.dark .top{background:#07111a}
+@media(max-width:850px){.hero-grid,.two{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.grid.four{grid-template-columns:repeat(2,1fr)}.links{display:none}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:520px){.grid,.grid.four{grid-template-columns:1fr}.hero{padding:42px 0}.search{flex-direction:column}.search .btn{width:100%}.wrap{padding:0 16px}.section{padding:35px 0}}
 </style>
 </head>
 <body>
-<header>
-<div class="wrap nav">
-<a class="brand" href="#home">Physio<span>Hub</span></a>
-<div class="menu" onclick="document.getElementById('links').classList.toggle('open')">☰</div>
-<nav class="links" id="links">
-<a href="#home">Home</a><a href="#courses">Courses</a><a href="#subjects">Subjects</a><a href="#papers">Question Papers</a><a href="#entrance">Entrance</a><a href="#quiz">Quiz</a><a href="#research">Research</a>
+<div class="top"><span>PhysioHub Learning • Learn. Practise. Research.</span><span>Educational resource for physiotherapy students and professionals</span></div>
+<nav class="nav">
+  <a class="brand" href="#home">Physio<span>Hub</span></a>
+  <div class="links">
+    <a href="#learn">Learning</a><a href="#clinical">Clinical</a><a href="#atlas">Anatomy</a><a href="#exam">MCQ</a><a href="#books">Books</a><a href="#research">Research</a><a href="#about">About</a>
+  </div>
+  <div class="toolrow" style="margin:0"><button class="btn light" onclick="toggleDark()">◐ Theme</button><button class="btn secondary" onclick="document.querySelector('#exam').scrollIntoView()">Start quiz</button></div>
 </nav>
-</div>
-</header>
+<header class="hero" id="home"><div class="wrap hero-grid">
+ <div><div class="eyebrow" style="color:#a8f0eb">Physiotherapy knowledge platform</div><h1>Build clinical confidence. One concept at a time.</h1><p>Explore anatomy, conditions, assessment techniques, exercise therapy, BPT and MPT learning, exam practice and research guidance in one place.</p>
+ <div class="search"><input id="globalSearch" placeholder="Search anatomy, conditions, tests, subjects..." oninput="searchSite()"><button class="btn" onclick="searchSite()">Search</button></div><div id="searchResults" class="small" style="color:white;margin-top:10px"></div></div>
+ <div class="hero-panel"><div class="statgrid"><div><strong> BPT </strong><span>Year-wise learning</span></div><div><strong>MPT</strong><span>Speciality learning</span></div><div><strong>MCQs</strong><span>Exam practice</span></div><div><strong>Clinical</strong><span>Skills and knowledge</span></div></div><hr style="border-color:#ffffff44;margin:20px 0"><b>Our learning approach</b><p style="margin-bottom:0">Understand the concept → assess the patient → plan treatment → review evidence.</p></div>
+</div></header>
 
-<main>
-<section class="hero" id="home">
-<div class="wrap hero-grid">
-<div>
-<span class="badge">PHYSIOTHERAPY LEARNING PLATFORM</span>
-<h1>Learn Physiotherapy with <span>PhysioHub</span></h1>
-<p>A student-focused learning website for BPT and MPT subjects, exam preparation, previous-year papers, MCQs, practical skills and research.</p>
-<div class="actions"><a class="btn primary" href="#courses">Start Learning</a><a class="btn secondary" href="#quiz">Try a Quiz</a></div>
-</div>
-<div class="hero-card"><div class="big">🩺</div><h2>PHYSIOHUB</h2><p>Learn • Practice • Test • Research</p></div>
-</div>
-</section>
-
-<section id="courses">
-<div class="wrap">
-<div class="section-head"><span class="eyebrow">COURSES</span><h2>Choose Your Learning Path</h2><p>Organized resources for undergraduate and postgraduate physiotherapy learners.</p></div>
+<section class="section" id="learn"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Student academy</div><h2>Explore learning pathways</h2><p class="muted">Structured learning for undergraduate and postgraduate physiotherapy.</p></div></div>
 <div class="grid">
-<div class="card"><div class="icon">📚</div><h3>BPT Learning</h3><p>Year-wise subjects, concepts, examination notes and revision resources.</p><a class="link" href="#bpt">Explore BPT →</a></div>
-<div class="card"><div class="icon">🎓</div><h3>MPT Learning</h3><p>Common subjects and speciality-based postgraduate learning.</p><a class="link" href="#mpt">Explore MPT →</a></div>
-<div class="card"><div class="icon">🧠</div><h3>MPT Entrance</h3><p>MCQs, anatomy, exercise therapy, neuro, cardio-respiratory and revision.</p><a class="link" href="#entrance">Prepare →</a></div>
-<div class="card"><div class="icon">📝</div><h3>Question Papers</h3><p>Access official TNMGRMU question-bank resources and organize your revision.</p><a class="link" href="#papers">View →</a></div>
-<div class="card"><div class="icon">🧪</div><h3>Practical Learning</h3><p>Assessment, special tests, exercise techniques, clinical reasoning and practical viva.</p><a class="link" href="#practical">Learn →</a></div>
-<div class="card"><div class="icon">🔬</div><h3>Research Hub</h3><p>Research methods, project writing, statistics and manuscript preparation.</p><a class="link" href="#research">Research →</a></div>
-</div>
-</div>
-</section>
+ <article class="card"><div class="emoji">📘</div><h3>BPT Learning</h3><p>Year-wise subjects, core concepts, practical topics and revision notes.</p><span class="tag">1st–4th year</span><a class="btn light" href="#subjects">Explore subjects</a></article>
+ <article class="card"><div class="emoji">🎓</div><h3>MPT Learning</h3><p>Speciality-focused study resources and advanced clinical concepts.</p><span class="tag">Postgraduate</span><a class="btn light" href="#specialities">Explore specialities</a></article>
+ <article class="card"><div class="emoji">📝</div><h3>MPT Entrance</h3><p>Entrance preparation, topic revision and practice questions.</p><span class="tag">Exam preparation</span><a class="btn light" href="#exam">Practise MCQs</a></article>
+ <article class="card"><div class="emoji">📄</div><h3>Question Papers</h3><p>Organise previous-year papers by university, course, subject and year.</p><p class="small">Add only papers you are permitted to share.</p></article>
+ <article class="card"><div class="emoji">🧑‍⚕️</div><h3>Practical Learning</h3><p>Assessment sequence, clinical reasoning, documentation and treatment planning.</p><a class="btn light" href="#clinical">View clinical library</a></article>
+ <article class="card"><div class="emoji">🏃</div><h3>Exercise Library</h3><p>Learn exercise categories, indications, precautions and progression.</p><a class="btn light" href="#exercise">Explore exercises</a></article>
+</div></div></section>
 
-<section id="bpt">
-<div class="wrap">
-<div class="section-head"><span class="eyebrow">BACHELOR OF PHYSIOTHERAPY</span><h2>BPT Year-wise Learning</h2><p>Build your foundation year by year.</p></div>
-<div class="year-grid">
-<div class="year"><h3>1st Year</h3><p>Anatomy, Physiology, Psychology & Sociology, Physics.</p></div>
-<div class="year"><h3>2nd Year</h3><p>Exercise Therapy, Biomechanics, Medicine, Surgery, Pathology & Microbiology.</p></div>
-<div class="year"><h3>3rd Year</h3><p>Electrotherapy, Orthopaedics, Neurology, Cardio-Respiratory & Community Medicine.</p></div>
-<div class="year"><h3>4th Year</h3><p>Physiotherapy in Orthopaedics, Neurology, Cardio-Respiratory & Rehabilitation.</p></div>
-</div>
-</div>
-</section>
+<section class="section alt" id="subjects"><div class="wrap"><div class="eyebrow">BPT curriculum</div><h2>Year-wise BPT subject guide</h2><div class="grid four">
+ <article class="card"><h3>First Year</h3><ul class="list"><li>Anatomy</li><li>Physiology</li><li>Biochemistry</li><li>Psychology</li><li>Sociology</li></ul></article>
+ <article class="card"><h3>Second Year</h3><ul class="list"><li>Pathology</li><li>Microbiology</li><li>Pharmacology</li><li>Exercise Therapy</li><li>Electrotherapy</li></ul></article>
+ <article class="card"><h3>Third Year</h3><ul class="list"><li>General Medicine</li><li>General Surgery</li><li>Orthopaedics</li><li>Physical diagnosis</li><li>Research basics</li></ul></article>
+ <article class="card"><h3>Fourth Year</h3><ul class="list"><li>Neurology</li><li>Cardiopulmonary PT</li><li>Community PT</li><li>Paediatric PT</li><li>Rehabilitation</li></ul></article>
+</div><p class="small">Curricula differ by university and regulation year. Confirm your university syllabus.</p></div></section>
 
-<section id="mpt" class="papers">
-<div class="wrap">
-<div class="section-head"><span class="eyebrow">MASTER OF PHYSIOTHERAPY</span><h2>MPT Specialities</h2><p>Explore postgraduate speciality learning.</p></div>
+<section class="section" id="specialities"><div class="wrap"><div class="eyebrow">MPT specialities</div><h2>Postgraduate speciality areas</h2><div class="grid four">
+ <div class="card"><h3>Musculoskeletal</h3><p>Spine, joints, sports injuries and orthopaedic rehabilitation.</p></div><div class="card"><h3>Neurology</h3><p>Stroke, spinal cord injury, movement disorders and neurorehabilitation.</p></div><div class="card"><h3>Cardiopulmonary</h3><p>Cardiac and respiratory assessment, ICU and pulmonary rehabilitation.</p></div><div class="card"><h3>Paediatrics</h3><p>Development, paediatric assessment and family-centred rehabilitation.</p></div><div class="card"><h3>Sports</h3><p>Injury prevention, return-to-sport and performance rehabilitation.</p></div><div class="card"><h3>Community</h3><p>Community-based rehabilitation and public health.</p></div><div class="card"><h3>Geriatrics</h3><p>Ageing, falls prevention, mobility and function.</p></div><div class="card"><h3>Women's Health</h3><p>Pelvic health and pregnancy/postpartum rehabilitation.</p></div>
+</div></div></section>
+
+<section class="section alt" id="clinical"><div class="wrap"><div class="eyebrow">Clinical knowledge library</div><h2>Clinical assessment and treatment topics</h2><div class="grid">
+ <div class="card"><h3>🦴 Orthopaedics</h3><p>Low back pain, neck pain, osteoarthritis, fractures, shoulder conditions and post-operative rehabilitation.</p><span class="tag">Assessment</span><span class="tag">Rehabilitation</span></div>
+ <div class="card"><h3>🧠 Neurology</h3><p>Stroke, Parkinson's disease, spinal cord injury, peripheral nerve injuries and balance disorders.</p><span class="tag">Motor control</span><span class="tag">Function</span></div>
+ <div class="card"><h3>🫁 Cardiopulmonary</h3><p>COPD, asthma, cardiac rehabilitation, airway clearance and exercise testing.</p><span class="tag">Respiratory</span><span class="tag">Cardiac</span></div>
+ <div class="card"><h3>👶 Paediatrics</h3><p>Developmental milestones, cerebral palsy, congenital conditions and paediatric rehabilitation.</p></div>
+ <div class="card"><h3>👵 Geriatrics</h3><p>Falls risk, frailty, gait, balance, strength and functional independence.</p></div>
+ <div class="card"><h3>📋 Clinical case studies</h3><p>Practise history taking, problem lists, goals, intervention choices and outcome measures.</p></div>
+</div><div class="notice" style="margin-top:18px">Clinical safety: this is an educational platform, not a substitute for individual assessment, supervision, local protocols or medical advice. Verify clinical content against current evidence and qualified professional review.</div></div></section>
+
+<section class="section" id="atlas"><div class="wrap"><div class="eyebrow">Interactive anatomy atlas</div><h2>Anatomy quick explorer</h2><p class="muted">Choose a body region to view a starter topic list. Expand this library with reviewed anatomy articles and diagrams.</p>
+<div class="two"><div class="card"><label for="region"><b>Select body region</b></label><select id="region" class="field" onchange="showAnatomy()"><option value="upper">Upper limb</option><option value="lower">Lower limb</option><option value="spine">Spine and trunk</option><option value="head">Head and neck</option><option value="thorax">Thorax</option></select><div id="anatomyOutput"></div></div>
+<div class="card"><h3>Anatomy article template</h3><p>For each structure, publish:</p><ul class="list"><li>Location and attachments</li><li>Origin and insertion (muscles)</li><li>Action and innervation</li><li>Blood supply where relevant</li><li>Clinical relevance and references</li></ul><p class="small">A full interactive 3D atlas requires separately licensed anatomical assets or a dedicated 3D viewer.</p></div></div>
+</div></section>
+
+<section class="section alt" id="tests"><div class="wrap"><div class="eyebrow">Clinical special tests</div><h2>Special test learning library</h2><div class="grid four">
+ <div class="card"><h3>Shoulder</h3><p>Neer, Hawkins-Kennedy, apprehension and rotator cuff tests.</p></div><div class="card"><h3>Knee</h3><p>Lachman, anterior drawer, posterior drawer and meniscal tests.</p></div><div class="card"><h3>Hip</h3><p>FABER, FADIR, Trendelenburg and Thomas test.</p></div><div class="card"><h3>Spine</h3><p>SLR, slump, cervical radiculopathy test cluster.</p></div><div class="card"><h3>Neurology</h3><p>Reflexes, tone, coordination and sensory examination.</p></div><div class="card"><h3>Cardiopulmonary</h3><p>Exercise tolerance and respiratory assessment measures.</p></div><div class="card"><h3>Paediatrics</h3><p>Developmental screening and age-appropriate functional assessment.</p></div><div class="card"><h3>Balance & gait</h3><p>Timed Up and Go, Berg Balance Scale and gait observation.</p></div>
+</div><p class="small">For each test include purpose, patient position, procedure, positive finding, diagnostic accuracy, limitations and source. A special test alone does not establish a diagnosis.</p></div></section>
+
+<section class="section" id="exercise"><div class="wrap"><div class="eyebrow">Exercise video library</div><h2>Exercise categories</h2><div class="grid four">
+ <div class="card"><h3>Strengthening</h3><p>Progressive resistance and functional strengthening.</p></div><div class="card"><h3>Stretching</h3><p>Mobility, flexibility and muscle length exercises.</p></div><div class="card"><h3>Balance</h3><p>Static, dynamic and task-specific balance activities.</p></div><div class="card"><h3>Gait training</h3><p>Walking practice, assistive devices and gait retraining.</p></div><div class="card"><h3>Respiratory</h3><p>Breathing control and airway clearance techniques.</p></div><div class="card"><h3>Neurological</h3><p>Task practice, motor control and functional training.</p></div><div class="card"><h3>Paediatric</h3><p>Play-based, age-appropriate movement activities.</p></div><div class="card"><h3>Sports rehab</h3><p>Agility, conditioning and return-to-sport progressions.</p></div>
+</div><p class="small">Add your own demonstration videos or links you have permission to use. Include indications, contraindications, dosage and safety notes.</p></div></section>
+
+<section class="section alt" id="exam"><div class="wrap"><div class="eyebrow">Examination centre</div><h2>Practice MCQ quiz</h2><div class="two"><div class="card"><div class="toolrow"><span class="tag">BPT / MPT practice</span><span class="tag">Instant feedback</span></div><div id="quizQuestion"></div><div id="quizOptions"></div><p id="quizFeedback" aria-live="polite"></p><div class="toolrow"><button class="btn" onclick="nextQuestion()">Next question</button><button class="btn light" onclick="resetQuiz()">Reset score</button></div></div>
+<div class="card"><h3>Your practice progress</h3><p><b id="score">0</b> correct answers</p><p><b id="attempts">0</b> questions attempted</p><p class="small">This demo score is stored only in this browser. It is not a formal examination result.</p></div></div></div></section>
+
+<section class="section" id="books"><div class="wrap"><div class="eyebrow">Digital textbook guide</div><h2>Recommended physiotherapy books</h2><p class="muted">A starter reading list. Check the edition recommended by your university and use legal library or publisher access.</p>
 <div class="grid">
-<div class="card"><div class="icon">🦴</div><h3>Orthopaedics</h3><p>Assessment, manual therapy, exercise therapy and rehabilitation.</p></div>
-<div class="card"><div class="icon">🧠</div><h3>Neurology</h3><p>Neuro assessment, motor recovery and neurological rehabilitation.</p></div>
-<div class="card"><div class="icon">❤️</div><h3>Cardio-Respiratory</h3><p>Cardiac, pulmonary, ICU and critical-care physiotherapy.</p></div>
-<div class="card"><div class="icon">👶</div><h3>Paediatrics</h3><p>Development, paediatric assessment and intervention.</p></div>
-<div class="card"><div class="icon">🏃</div><h3>Sports</h3><p>Sports injury prevention, assessment and rehabilitation.</p></div>
-<div class="card"><div class="icon">🤰</div><h3>OBG</h3><p>Physiotherapy in obstetrics and gynaecology.</p></div>
-</div>
-</div>
-</section>
+ <div class="card"><h3>First Year</h3><ul class="list"><li>B.D. Chaurasia – Human Anatomy</li><li>Guyton & Hall – Medical Physiology</li><li>Satyanarayana – Biochemistry</li><li>Introductory Psychology textbook</li></ul></div>
+ <div class="card"><h3>Second Year</h3><ul class="list"><li>Kisner & Colby – Therapeutic Exercise</li><li>Norkin & Levangie – Joint Structure and Function</li><li>Clayton's Electrotherapy</li><li>Daniels & Worthingham – Muscle Testing</li></ul></div>
+ <div class="card"><h3>Third Year</h3><ul class="list"><li>Robbins – Basic Pathology</li><li>K.D. Tripathi – Pharmacology</li><li>Davidson's – Principles and Practice of Medicine</li><li>Bailey & Love – Surgery</li></ul></div>
+ <div class="card"><h3>Fourth Year</h3><ul class="list"><li>Umphred – Neurological Rehabilitation</li><li>Magee – Orthopedic Physical Assessment</li><li>Hillegass – Cardiopulmonary Physical Therapy</li><li>Tecklin – Pediatric Physical Therapy</li></ul></div>
+ <div class="card"><h3>MPT / Advanced</h3><ul class="list"><li>Research methodology and biostatistics</li><li>Evidence-based practice resources</li><li>Speciality-specific clinical texts</li><li>Current clinical practice guidelines</li></ul></div>
+ <div class="card"><h3>How to use this library</h3><p>Record author, title, edition, publisher, ISBN and legal access link for every book entry. Do not upload pirated PDFs.</p></div>
+</div></div></section>
 
-<section id="subjects">
-<div class="wrap">
-<div class="section-head"><span>LEARNING LIBRARY</span><h2>Find a Subject</h2><p>Search the learning library. More detailed lessons can be added subject by subject.</p></div>
-<div class="searchbox"><input id="subjectSearch" type="search" placeholder="🔎 Search Anatomy, PNF, Stroke, Exercise Therapy..."></div>
-<div class="subjects" id="subjectList">
-<div class="subject"><strong>Anatomy</strong><small>Upper limb • Lower limb • Neuroanatomy</small></div>
-<div class="subject"><strong>Physiology</strong><small>Systems • Exercise physiology</small></div>
-<div class="subject"><strong>Exercise Therapy</strong><small>ROM • Strengthening • Stretching • Mobility</small></div>
-<div class="subject"><strong>Electrotherapy</strong><small>Current • Ultrasound • SWD • TENS</small></div>
-<div class="subject"><strong>Biomechanics</strong><small>Movement • Gait • Kinetics</small></div>
-<div class="subject"><strong>Orthopaedics</strong><small>OA • Fractures • TKR • THR</small></div>
-<div class="subject"><strong>Neurology</strong><small>Stroke • SCI • CP • Parkinsonism</small></div>
-<div class="subject"><strong>Cardio-Respiratory</strong><small>COPD • ICU • Chest physiotherapy</small></div>
-<div class="subject"><strong>Paediatrics</strong><small>Milestones • Reflexes • CP</small></div>
-<div class="subject"><strong>PNF</strong><small>Patterns • Techniques • Applications</small></div>
-<div class="subject"><strong>Research</strong><small>Methods • Statistics • Manuscript</small></div>
-<div class="subject"><strong>Clinical Assessment</strong><small>Tests • Measures • Documentation</small></div>
-</div>
-</div>
-</section>
+<section class="section alt" id="dictionary"><div class="wrap"><div class="eyebrow">Physio dictionary</div><h2>Quick physiotherapy glossary</h2><div class="two"><div class="card"><input id="dictSearch" class="field" placeholder="Search term e.g. ROM, ADL..." oninput="filterDictionary()"><div id="dictList"></div></div><div class="card"><h3>Common abbreviations</h3><p><b>ROM</b> – Range of Motion</p><p><b>MMT</b> – Manual Muscle Testing</p><p><b>ADL</b> – Activities of Daily Living</p><p><b>HEP</b> – Home Exercise Program</p><p><b> gait</b> – Pattern of walking</p><p><b>FIM</b> – Functional Independence Measure</p></div></div></div></section>
 
-<section id="papers" class="papers">
-<div class="wrap">
-<div class="section-head"><span>EXAM PREPARATION</span><h2>Previous Year Question Papers</h2><p>Official TNMGRMU question-bank resources for BPT and MPT.</p></div>
-<div class="paper-layout">
-<div class="paper-box"><h3>📚 BPT</h3><ul>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/allied-health-science-ug-courses-4/">BPT 1st Year →</a></li>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/allied-health-science-ug-courses-4/">BPT 2nd Year →</a></li>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/allied-health-science-ug-courses-4/">BPT 3rd Year →</a></li>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/allied-health-science-ug-courses-4/">BPT 4th Year →</a></li>
-</ul></div>
-<div class="paper-box"><h3>🎓 MPT</h3><ul>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/pg-course-m-p-t/">MPT 1st Year →</a></li>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/pg-course-m-p-t/">Orthopaedics →</a></li>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/pg-course-m-p-t/">Neurology →</a></li>
-<li><a target="_blank" href="https://www.tnmgrmu.ac.in/examination/question-bank/allied-health-sciences-e-questions/pg-course-m-p-t/">Cardio-Respiratory / Paediatrics / Sports / OBG →</a></li>
-</ul></div>
-</div>
-</div>
-</section>
+<section class="section" id="research"><div class="wrap"><div class="eyebrow">Research and publication centre</div><h2>Learn evidence-based practice</h2><div class="grid four">
+ <div class="card"><h3>Research question</h3><p>Build focused questions using PICO: Population, Intervention, Comparison, Outcome.</p></div><div class="card"><h3>Study design</h3><p>Understand trials, observational studies, reviews and case reports.</p></div><div class="card"><h3>Statistics</h3><p>Learn descriptive statistics, hypothesis testing, confidence intervals and effect sizes.</p></div><div class="card"><h3>Manuscript writing</h3><p>Title page, abstract, methods, results, discussion, references and reporting checklists.</p></div><div class="card"><h3>Literature search</h3><p>Plan database searches and assess relevance and quality.</p></div><div class="card"><h3>Referencing</h3><p>Use Vancouver style consistently and verify every reference.</p></div><div class="card"><h3>Trial registration</h3><p>Understand prospective registration requirements and registry procedures.</p></div><div class="card"><h3>Ethics</h3><p>Learn consent, privacy, ethics review and responsible research conduct.</p></div>
+</div></div></section>
 
-<section id="entrance" class="feature">
-<div class="wrap feature-grid">
-<div><span class="eyebrow" style="color:#91ebe4">MPT ENTRANCE</span><h2>Prepare Smarter</h2><p>Use topic-wise revision, MCQs and clinical concepts for entrance preparation.</p></div>
-<ul class="checks"><li>✓ Anatomy & Neuroanatomy</li><li>✓ Exercise Therapy</li><li>✓ Electrotherapy</li><li>✓ Orthopaedics</li><li>✓ Neurology</li><li>✓ Cardio-Respiratory</li><li>✓ Paediatrics</li><li>✓ PNF & Rehabilitation</li></ul>
-</div>
-</section>
+<section class="section alt" id="tools"><div class="wrap"><div class="eyebrow">Clinical tools</div><h2>Quick reference tools</h2><div class="grid">
+ <div class="card"><h3>Goniometry guide</h3><p>Document joint, side, active/passive range, patient position, axis, stationary arm and moving arm.</p></div>
+ <div class="card"><h3>Muscle testing</h3><p>Review MMT grades 0–5, positioning, stabilization, resistance and documentation.</p></div>
+ <div class="card"><h3>Outcome measures</h3><p>Choose validated measures appropriate to the population, condition and clinical question.</p></div>
+ <div class="card"><h3>Case study builder</h3><p>Use a structured format: history, examination, problem list, goals, plan, reassessment and reflection.</p></div>
+ <div class="card"><h3>Patient education</h3><p>Create clear, accessible explanations and home-program instructions with safety guidance.</p></div>
+ <div class="card"><h3>Career centre</h3><p>Explore CV preparation, interview skills, continuing education and professional development.</p></div>
+</div></div></section>
 
-<section id="practical">
-<div class="wrap">
-<div class="section-head"><span>CLINICAL SKILLS</span><h2>Practical Learning</h2><p>Build the clinical knowledge needed for practical examinations and patient care.</p></div>
-<div class="grid">
-<div class="card"><div class="icon">🩺</div><h3>Assessment</h3><p>History taking, observation, palpation, ROM, MMT and functional assessment.</p></div>
-<div class="card"><div class="icon">📏</div><h3>Special Tests</h3><p>Learn indications, positions, procedures and interpretation of common tests.</p></div>
-<div class="card"><div class="icon">🏋️</div><h3>Exercise Prescription</h3><p>Understand dosage, progression, precautions and clinical application.</p></div>
-</div>
-</div>
-</section>
+<section class="section" id="admin"><div class="wrap"><div class="eyebrow">Content management demo</div><h2>Admin / article submission area</h2><div class="two"><div class="card"><h3>Add a learning article</h3><p class="small">Demo only: saves entries in this browser using local storage. It does not create a secure admin account or publish to the live site for all visitors.</p><input class="field" id="articleTitle" placeholder="Article title"><select class="field" id="articleCategory"><option>Anatomy</option><option>Clinical</option><option>Exercise Therapy</option><option>Research</option><option>Student Learning</option></select><textarea class="field" id="articleBody" rows="4" placeholder="Short article summary / draft"></textarea><button class="btn" onclick="saveArticle()">Save local draft</button></div><div class="card"><h3>Saved local drafts</h3><div id="articleList"></div></div></div></div></section>
 
-<section id="quiz" class="quiz">
-<div class="wrap">
-<div class="section-head"><span>QUICK TEST</span><h2>Physiotherapy MCQ</h2><p>Try a sample question.</p></div>
-<div class="quiz-box">
-<h3>Which PNF pattern is associated with shoulder flexion, abduction and external rotation?</h3>
-<button class="option" onclick="answer(false)">A. D1 Extension</button>
-<button class="option" onclick="answer(true)">B. D2 Flexion</button>
-<button class="option" onclick="answer(false)">C. D2 Extension</button>
-<button class="option" onclick="answer(false)">D. D1 Flexion</button>
-<div id="quizResult"></div>
-</div>
-</div>
-</section>
+<section class="section alt" id="about"><div class="wrap"><div class="two"><div class="card"><div class="eyebrow">About the platform</div><h2>PhysioHub Learning</h2><p>A learning-focused platform for physiotherapy students, clinicians and researchers. Our goal is to make knowledge easier to explore and apply responsibly.</p><p><b>Platform principles:</b> evidence-informed content, clear explanations, clinical safety, accessibility and continuous review.</p></div><div class="card"><div class="eyebrow">Founder profile</div><h2>Nantha Kumar, BPT</h2><p><b>Physiotherapist | Researcher</b></p><p>Founder of PhysioHub Learning</p><p>Professional interests: Musculoskeletal Physiotherapy, Neurological Rehabilitation, Sports Physiotherapy and Evidence-Based Practice.</p><p class="small">Add your professional photograph, verified qualifications, contact email and professional links before publishing.</p></div></div></div></section>
 
-<section id="research">
-<div class="wrap">
-<div class="section-head"><span>RESEARCH HUB</span><h2>Research & Publication</h2><p>Learn the basics of physiotherapy research and academic writing.</p></div>
-<div class="grid">
-<div class="card"><div class="icon">🔬</div><h3>Research Methods</h3><p>Study design, sampling, variables, reliability and validity.</p></div>
-<div class="card"><div class="icon">📊</div><h3>Statistics</h3><p>Understand descriptive statistics, hypothesis testing and interpretation.</p></div>
-<div class="card"><div class="icon">📄</div><h3>Manuscript Writing</h3><p>Title, abstract, introduction, methods, results, discussion and references.</p></div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap about">
-<div class="profile"><div class="person">👨‍⚕️</div><h3>Nantha Kumar, BPT</h3><p>Physiotherapist / Researcher</p></div>
-<div><span class="eyebrow">ABOUT PHYSIOHUB</span><h2>One place for physiotherapy learning</h2><p>PhysioHub is designed as a growing educational platform for physiotherapy students and learners. The goal is to organize subjects, clinical concepts, examination preparation, question papers, quizzes and research resources in a simple mobile-friendly website.</p><p><strong>Founder / Researcher:</strong> Nantha Kumar, BPT</p></div>
-</div>
-</section>
-</main>
-
-<footer>
-<div class="wrap footer-grid">
-<div><h3>PhysioHub</h3><p>Physiotherapy Learning • Practice • Test • Research</p></div>
-<div><h3>Learning</h3><p><a href="#bpt">BPT</a></p><p><a href="#mpt">MPT</a></p><p><a href="#subjects">Subjects</a></p></div>
-<div><h3>Exams</h3><p><a href="#papers">Question Papers</a></p><p><a href="#entrance">MPT Entrance</a></p><p><a href="#quiz">MCQ Quiz</a></p></div>
-</div>
-<div class="wrap copy">© 2026 PhysioHub. Educational platform.</div>
-</footer>
+<footer class="footer"><div class="wrap"><h2 style="color:white">PhysioHub Learning</h2><p>Learn • Practise • Research</p><p class="small" style="color:#c6d7e2">Educational content should be reviewed by qualified professionals and updated with current references. Respect copyright and patient confidentiality.</p><p>© <span id="year"></span> PhysioHub Learning. All rights reserved.</p><a href="#home">Back to top ↑</a></div></footer>
 
 <script>
-const input=document.getElementById('subjectSearch');
-const items=[...document.querySelectorAll('.subject')];
-input.addEventListener('input',()=>{
- const q=input.value.toLowerCase().trim();
- items.forEach(item=>item.style.display=item.innerText.toLowerCase().includes(q)?'block':'none');
-});
-function answer(correct){
- const r=document.getElementById('quizResult');
- r.textContent=correct?'✅ Correct! D2 Flexion is shoulder flexion, abduction and external rotation.':'❌ Try again. Remember: D2 Flexion = shoulder flexion + abduction + external rotation.';
- r.style.color=correct?'#087f5b':'#b42318';
-}
+const anatomy={
+ upper:["Clavicle and scapula","Humerus, radius and ulna","Carpal, metacarpal and phalangeal bones","Brachial plexus","Rotator cuff and scapular muscles"],
+ lower:["Pelvis and femur","Patella, tibia and fibula","Tarsal, metatarsal and phalangeal bones","Lumbar and sacral plexuses","Hip, knee and ankle muscle groups"],
+ spine:["Vertebral column","Intervertebral discs","Spinal ligaments","Back muscles","Spinal cord and meninges"],
+ head:["Cranial bones","Facial bones","Cervical muscles","Cranial nerves","Temporomandibular joint"],
+ thorax:["Ribs and sternum","Diaphragm","Intercostal muscles","Lungs and pleura","Heart and great vessels"]
+};
+function showAnatomy(){let k=document.getElementById('region').value;document.getElementById('anatomyOutput').innerHTML='<h3>'+({upper:'Upper limb',lower:'Lower limb',spine:'Spine and trunk',head:'Head and neck',thorax:'Thorax'}[k])+'</h3><ul class="list">'+anatomy[k].map(x=>'<li>'+x+'</li>').join('')+'</ul>'}
+const questions=[
+ {q:"Which nerve supplies the diaphragm?",o:["Phrenic nerve","Vagus nerve","Radial nerve","Femoral nerve"],a:0,e:"The phrenic nerve (C3–C5) provides the principal motor supply to the diaphragm."},
+ {q:"Which test is commonly used to assess hamstring flexibility?",o:["Thomas test","Straight leg raise only","Modified sit-and-reach","Apley test"],a:2,e:"The sit-and-reach test is commonly used as a field measure of posterior-chain flexibility; interpret according to protocol."},
+ {q:"What does ROM stand for?",o:["Rate of movement","Range of motion","Rotation of muscle","Resting output measure"],a:1,e:"ROM means range of motion."},
+ {q:"Which muscle is a primary knee extensor?",o:["Biceps femoris","Semitendinosus","Quadriceps femoris","Gastrocnemius"],a:2,e:"The quadriceps femoris group is the primary knee extensor."},
+ {q:"PICO is used to structure what?",o:["A research question","A gait cycle","A muscle grade","A reflex test"],a:0,e:"PICO stands for Population, Intervention, Comparison and Outcome."}
+];
+let qi=0,score=0,attempts=0,answered=false;
+function renderQuiz(){let q=questions[qi];document.getElementById('quizQuestion').innerHTML='<b>Question '+(qi+1)+' of '+questions.length+'</b><h3>'+q.q+'</h3>';document.getElementById('quizOptions').innerHTML=q.o.map((x,i)=>'<button class="quiz-option" onclick="answer('+i+')">'+String.fromCharCode(65+i)+'. '+x+'</button>').join('');document.getElementById('quizFeedback').textContent='';answered=false;updateScore()}
+function answer(i){if(answered)return;answered=true;attempts++;let q=questions[qi];if(i===q.a){score++;document.getElementById('quizFeedback').textContent='Correct! '+q.e}else{document.getElementById('quizFeedback').textContent='Not quite. Correct answer: '+q.o[q.a]+'. '+q.e}updateScore()}
+function nextQuestion(){qi=(qi+1)%questions.length;renderQuiz()}
+function resetQuiz(){score=0;attempts=0;qi=0;renderQuiz()}
+function updateScore(){document.getElementById('score').textContent=score;document.getElementById('attempts').textContent=attempts}
+const dictionary=[["ADL","Activities of Daily Living"],["HEP","Home Exercise Program"],["MMT","Manual Muscle Testing"],["ROM","Range of Motion"],["TUG","Timed Up and Go test"],["FIM","Functional Independence Measure"],[" proprioception","Awareness of joint position and movement"],["Gait","Pattern of walking"],["Spasticity","Velocity-dependent increase in stretch reflex activity"]].sort((a,b)=>a[0].localeCompare(b[0]));
+function filterDictionary(){let s=document.getElementById('dictSearch').value.toLowerCase();document.getElementById('dictList').innerHTML=dictionary.filter(x=>(x[0]+x[1]).toLowerCase().includes(s)).map(x=>'<div class="item"><strong>'+x[0]+'</strong><br>'+x[1]+'</div>').join('')||'<p>No matching term found.</p>'}
+function searchSite(){let q=document.getElementById('globalSearch').value.toLowerCase().trim();let sections=[...document.querySelectorAll('section[id]')];let matches=sections.filter(s=>(s.innerText||'').toLowerCase().includes(q));let out=document.getElementById('searchResults');if(!q){out.textContent='Try a topic such as anatomy, stroke, exercise, research or books.';return}out.innerHTML=matches.slice(0,6).map(s=>'<a style="display:inline-block;margin:4px 10px 4px 0;text-decoration:underline" href="#'+s.id+'">'+s.querySelector('h2')?.innerText+'</a>').join('')||'No matching section found. Try a broader keyword.'}
+function toggleDark(){document.body.classList.toggle('dark');localStorage.setItem('physiohub-dark',document.body.classList.contains('dark')?'1':'0')}
+function saveArticle(){let title=document.getElementById('articleTitle').value.trim(),body=document.getElementById('articleBody').value.trim(),cat=document.getElementById('articleCategory').value;if(!title||!body){alert('Please enter an article title and draft.');return}let arr=JSON.parse(localStorage.getItem('physiohub-drafts')||'[]');arr.push({title,body,cat,date:new Date().toLocaleDateString()});localStorage.setItem('physiohub-drafts',JSON.stringify(arr));document.getElementById('articleTitle').value='';document.getElementById('articleBody').value='';renderArticles()}
+function renderArticles(){let arr=JSON.parse(localStorage.getItem('physiohub-drafts')||'[]');document.getElementById('articleList').innerHTML=arr.length?arr.map((x,i)=>'<div class="item"><strong>'+escapeHtml(x.title)+'</strong><div class="small">'+escapeHtml(x.cat)+' • '+escapeHtml(x.date)+'</div><p>'+escapeHtml(x.body)+'</p><button class="btn light" onclick="deleteArticle('+i+')">Delete draft</button></div>').join(''):'<p class="muted">No local drafts yet.</p>'}
+function deleteArticle(i){let arr=JSON.parse(localStorage.getItem('physiohub-drafts')||'[]');arr.splice(i,1);localStorage.setItem('physiohub-drafts',JSON.stringify(arr));renderArticles()}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.getElementById('year').textContent=new Date().getFullYear();
+if(localStorage.getItem('physiohub-dark')==='1')document.body.classList.add('dark');
+showAnatomy();renderQuiz();filterDictionary();renderArticles();
 </script>
-</body>
-</html>
+</body></html>
